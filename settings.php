@@ -113,7 +113,7 @@ $settings['restore_free_access'] = FALSE;
  * This can also be set to a value of FALSE to disable the backup capability,
  * for sites that have an alternative backup mechanism in place.
  */
-$settings['backup_directory'] = 'files/backups_0049233e5abef479f6142f253449fe80';
+$settings['backup_directory'] = 'files/backups_86158f074d956cbe0052f87f70fefa38';
 
 /**
  * Salt for one-time login links and cancel links, form tokens, etc.
